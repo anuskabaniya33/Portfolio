@@ -1,0 +1,177 @@
+/* ===== Base & Variables ===== */
+:root {
+    --primary: #2c7be5;
+    --dark: #0b0f19;
+    --surface: #121826;
+    --light: #ffffff;
+    --muted: #9aa5b1;
+    --border: rgba(255, 255, 255, 0.08);
+    --radius: 8px;
+    --transition: all 0.25s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--dark);
+    color: var(--light);
+    line-height: 1.6;
+}
+
+/* ===== Layout ===== */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 1.5rem;
+}
+
+.section {
+    padding: 4rem 0;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: var(--light);
+    border-bottom: 2px solid var(--primary);
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    position: fixed;
+    width: 100%;
+    background: rgba(11, 15, 25, 0.95);
+    border-bottom: 1px solid var(--border);
+    padding: 0.9rem 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--light);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* ===== Hero ===== */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--dark);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+/* ===== About ===== */
+#about p {
+    max-width: 700px;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+/* ===== Experience ===== */
+.experience-item {
+    background: var(--surface);
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.experience-item h3 {
+    color: var(--light);
+    margin-bottom: 0.4rem;
+    font-size: 1.05rem;
+}
+
+.experience-item p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* ===== Skills ===== */
+#skills ul {
+    list-style: none;
+    margin-top: 1rem;
+    padding: 0;
+}
+
+#skills li {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.95rem;
+}
+
+/* ===== Contact ===== */
+#contact {
+    text-align: center;
+}
+
+#contact p {
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+/* ===== Footer ===== */
+.footer {
+    text-align: center;
+    padding: 1rem 0;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
